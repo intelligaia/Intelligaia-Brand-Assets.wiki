@@ -1,13 +1,15 @@
 # Daily Updates
 
-Day-by-day log of what changed, what was committed, and what's planned for the Intelligaia Brand Assets project. Updated automatically by the Brand Assets Daily Bot.
+Day-by-day log of what changed, what was committed, and what's planned for the Intelligaia Brand Assets project. Updated automatically by **Sutra** (सूत्र), build-reporting agent.
 
 ---
 
-## Thursday, 13 August 2026
+## Thursday, 13 August 2026 — ✅ Sent to Google Chat
 
-### Commits today
-No new commits pushed to `main` today (Aug 13 IST). Last push was Aug 12 23:08 IST.
+> Sutra update sent at ~10 PM IST. No new commits today; hero redesign in progress.
+
+### Status: Website & Library
+Live and serving on GitHub Pages. 11 dark pages, 11 light pages, 315 assets, 650 files tracked. 5 Claude skills, 2 additional modules.
 
 ### Uncommitted local changes (in progress)
 - **`website/dark/00 Home.html`** — hero collage redesign: replaced CSS-drawn cutouts (cream-mounted photos, paper-edge filters, sticky notes) with five new PNG banner assets using alpha-aware `drop-shadow`. New arrangement follows the site's IA story diagonal: foundations → brand assets → construction → shipped artifact. ~145 lines changed.
