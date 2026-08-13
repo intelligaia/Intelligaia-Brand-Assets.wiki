@@ -1,38 +1,27 @@
 # Daily Updates
 
-Day-by-day log of what changed, what was committed, and what's planned for the Intelligaia Brand Assets project.
+Day-by-day log of what changed, what was committed, and what's planned for the Intelligaia Brand Assets project. Updated automatically by the Brand Assets Daily Bot.
 
 ---
 
 ## Thursday, 13 August 2026
 
-### What happened today
-- **Portal home page redesign (in progress, uncommitted)** — replaced the old CSS-drawn collage cutouts (cream-mounted photos, paper-edge filters, sticky notes) with five new PNG banner assets (`website/assets/Website banner assets/`). The new hero uses alpha-aware `drop-shadow` instead of `box-shadow`, arranged as a story diagonal following the site's IA order: foundations (swatches, type) → brand assets (characters) → construction (lighthouse) → shipped artifact (capability statement). Both dark and light home pages updated (~145 lines changed each).
-- **5 new banner assets added** (untracked): Lighthouse, Characters, Swatches, Typo, Capability Statement.
+### Commits today
+No new commits pushed to `main` today (Aug 13 IST). Last push was Aug 12 23:08 IST.
 
-### Commits pushed today (Aug 12–13)
+### Uncommitted local changes (in progress)
+- **`website/dark/00 Home.html`** — hero collage redesign: replaced CSS-drawn cutouts (cream-mounted photos, paper-edge filters, sticky notes) with five new PNG banner assets using alpha-aware `drop-shadow`. New arrangement follows the site's IA story diagonal: foundations → brand assets → construction → shipped artifact. ~145 lines changed.
+- **`website/light/00 Home.html`** — same hero redesign for light theme. ~148 lines changed.
+- **`website/assets/Website banner assets/`** — 5 new untracked PNGs:
+  - Lighthouse.png
+  - Characters.png
+  - Swatches.png
+  - Typo.png
+  - Capability Statement.png
 
-| Commit | Author | What |
-|---|---|---|
-| `e2ed4f5` | Yogesh Singh | Add Intelligaia Whitepaper Skill module — one-click `.skill` zip with SKILL.md, design-system, workflow, dos/don'ts, section prompts, profiles, intake protocol, sync matrix, naming convention, placeholder system, shell HTML, logo |
-| `32a199a` | Neeraj | Expand CPQ Insight skill — capabilities, integrations, journeys, UX modules |
-| `3ce3e21` | Neeraj | Add Intelligaia Landing Page skill (Agentic Pages v11 system) under Intelligaia Skills/ — SKILL.md, 4 level files (L0–L3), 5 reference files, .skill package |
-| `d805589` | Aryan | v1 (Google Doc Skill placeholder) |
-| `2f406e4` | Neeraj | Add Smart Driving Test case study (V2) + poster (V1) |
-| `1fa76ec` | Neeraj | Add CPQ Insight skill (v0.4) — full knowledge package |
-| `f5b43f2` | Yogesh Singh | Add Intelligaia Landing Page skill module (.skill + SKILL.md, levels, reference assets) |
-| `737904e` | Yogesh Singh | Branding wordmark, Assets nav label, whitepapers split back out |
-| `c418790` | Yogesh Singh | Catalog: fixed A4 stage, golden-ratio grid toggle, hero spacing |
-| `6a8effc` | Yogesh Singh | Navigation rebuild: spectrum wordmark, merged publications, resources bar |
-| `03c7a85` | Neeraj | Group Intelligaia skills under 'Intelligaia Skills/' parent folder |
-| `8e89d7c` | Yogesh Singh | Add whitepaper HTML files: Intelligaia Case Study AI-EAM 2026 + AgentVine case study |
-| `3b85521` | Yogesh Singh | Fix stale repo URLs after rename; register modules in index.json |
-| `76efdb6` | Yogesh Singh | Diagrams: documented gallery of all seven published diagrams |
-
-### Uncommitted local changes
-- `website/dark/00 Home.html` — hero collage redesign (CSS cutouts → PNG banner assets)
-- `website/light/00 Home.html` — same hero redesign for light theme
-- `website/assets/Website banner assets/` — 5 new PNG files (Lighthouse, Characters, Swatches, Typo, Capability Statement)
+### Wiki
+- **Wiki created today** — Home page (project overview, repo structure, planning, team) + Daily Updates page (this page).
+- Wiki URL: https://github.com/intelligaia/Intelligaia-Brand-Assets/wiki
 
 ### Tasks for tomorrow
 - [ ] Commit and push the home page hero redesign + new banner assets
@@ -42,20 +31,39 @@ Day-by-day log of what changed, what was committed, and what's planned for the I
 
 ## Wednesday, 12 August 2026
 
-### What happened
-- **Repo renamed** from `Intelligaia-Illustration-Library-` to `Intelligaia-Brand-Assets`
-- **Local folder renamed** to match
-- **Portal restructured** — moved `light/`, `dark/`, `assets/`, `index.html`, `START HERE.html`, `index.json` into `website/` subfolder
-- **GitHub Pages switched** from legacy builder to GitHub Actions workflow (`.github/workflows/pages.yml`)
-- **Root `index.html` redirect** changed from `START HERE.html` to `dark/00 Home.html` (dark theme is the landing page)
-- **`index.json` updated** — fixed all URLs for new repo name + `website/` paths
-- **AGENTS.md + README.md updated** — all folder references reflect new structure
-- **Multiple skills added** — Whitepaper Skill, Landing Page skill, CPQ Insight skill, Google Doc Skill placeholder
-- **Nucleux Base Components** module added by Prabhjit
-- **Readout Tracker Project Status** module added by Rajiv
+### Commits (18:00 onwards — 19 commits, 3 contributors)
 
-### Key commits
-- `ee18afc` Restructure: move portal into website/ subfolder, add GitHub Actions Pages workflow
-- `f6bca80` Root redirect → dark/00 Home.html (dark theme landing page)
-- `82e5d58` (Rajiv) Add Readout Tracker Project Status module — 10-slide template deck
-- `e113bd3` (Prabhjit) nucleux-base-components-skill
+**Portal & navigation (Yogesh Singh)**
+- `aa00afe` Rework detail page structure: dense Foundations, fixed asset detail
+- `0ee04da` Remove all numbering; rework Foundations philosophy and principles
+- `76add00` Fix the blank-screen gap; real composite previews on brand assets
+- `5b953ec` Foundations: drop redundant hero preview, raise small text sitewide
+- `c6111aa` Brand assets IS the library — remove the pointless menu hop
+- `4df1e27` Library shows finished assets only; construction moves to the detail page
+- `0a4c157` Functional carousels with per-item panels; nav active state; skill hooks
+- `ccd1acb` Category cards, character names, Figma and Git references
+- `0dd2618` Fix blank detail pages — JS was injected into a script src tag
+- `6a8effc` Navigation rebuild: spectrum wordmark, merged publications, resources bar
+- `c418790` Catalog: fixed A4 stage, golden-ratio grid toggle, hero spacing
+- `737904e` Branding wordmark, Assets nav label, whitepapers split back out
+- `f5b43f2` Add Intelligaia Landing Page skill module (.skill + SKILL.md, levels, reference)
+- `8e89d7c` Add whitepaper HTML files: Intelligaia Case Study AI-EAM 2026 + AgentVine case study
+- `e2ed4f5` Add Intelligaia Whitepaper Skill module
+
+**Skills (Neeraj)**
+- `1fa76ec` Add CPQ Insight skill (v0.4) — full knowledge package
+- `2f406e4` Add Smart Driving Test case study (V2) + poster (V1)
+- `3ce3e21` Add Intelligaia Landing Page skill (Agentic Pages v11 system) under Intelligaia Skills/
+- `32a199a` Expand CPQ Insight skill — capabilities, integrations, journeys, UX modules
+- `03c7a85` Group Intelligaia skills under 'Intelligaia Skills/' parent folder
+
+**Other**
+- `d805589` (Aryan) v1 — Google Doc Skill placeholder
+
+### Key events
+- **Repo renamed** from `Intelligaia-Illustration-Library-` to `Intelligaia-Brand-Assets`
+- **Portal restructured** — moved into `website/` subfolder
+- **GitHub Pages switched** to GitHub Actions workflow
+- **Root redirect** changed to `dark/00 Home.html` (dark theme landing)
+- **5 Claude skills** now grouped under `Intelligaia Skills/`
+- **2 new modules**: Nucleux Base Components (Prabhjit), Readout Tracker (Rajiv)
