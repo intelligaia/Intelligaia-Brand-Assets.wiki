@@ -4,6 +4,38 @@ Day-by-day log of what changed, what was committed, and what's planned for the I
 
 ---
 
+## Friday, 14 August 2026 — ✅ Sent to Google Chat
+
+> Sutra update sent at ~10 PM IST. 7 commits, 3 contributors.
+
+### Status: Website & Library
+Live and serving on GitHub Pages. 11 dark pages, 11 light pages, 320 assets, 777 files tracked. 6 Claude skills (Nucleux Base Components consolidated under Intelligaia Skills/), 1 additional module (Readout Tracker Project Status).
+
+### Commits today (7 commits, 3 contributors — Yogesh Singh, Prabhjit Singh, Aryan)
+
+**Skill restructuring & additions**
+- `ea7b078` Prabhjit Singh — Nucleux Base Components moved under `Intelligaia Skills/` (repo-level restructuring; skill was at root, now grouped with the other skills)
+- `747c14a` Yogesh Singh — Landing Page skill: SKILL.md + README reworked, new LEVELS.md added (.skill package rebuilt)
+- `6a2e5fc` Yogesh Singh — Landing Page skill: levels L0–L3 added (landing page, about, pages, detail pages), new header.css + header.html reference, shell.css updated
+- `f1a3f27` Aryan — Google Doc Skill: proposal-demo.docx added (demo output)
+- `6dcae7c`, `95991ae` — merge commits
+
+**Asset detail page**
+- `47bfb23` Yogesh Singh — Asset detail page: real character names, titled header, top gap removed (both themes)
+
+### What's done (design level)
+- Nucleux Base Components skill consolidated under Intelligaia Skills/ — all modules now grouped in one place
+- Landing Page skill expanded with a full levels system (L0–L3: landing page, about, pages, detail pages)
+- Asset detail pages now show real character names and a titled header (visible improvement)
+- Google Doc Skill has its first demo output (proposal-demo.docx)
+
+### What's pending
+- Home page hero redesign (new banner assets) — still uncommitted locally as of yesterday's note; not in today's commits
+- Unification of the two typography systems (web Oswald/Geist vs deck Montserrat) — still planned
+- Google Doc Skill — placeholder module, now has demo output but not yet a full skill
+
+---
+
 ## Thursday, 13 August 2026 — ✅ Sent to Google Chat
 
 > Sutra update sent at ~10 PM IST. No new commits today; hero redesign in progress.
