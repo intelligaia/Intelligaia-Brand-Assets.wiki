@@ -4,6 +4,34 @@ Day-by-day log of what changed, what was committed, and what's planned for the I
 
 ---
 
+## Monday, 17 August 2026
+
+### Status: Website & Library
+**v2 is live.** The brand portal now serves a new site version (`website/v2/`) with `ds/` (design system) and `mk/` (marketing) subsections. Root `index.html` redirects to `v2/00 Home.html`. v1 dark + light themes archived but still accessible.
+
+### What's done (design level)
+- **v2 site version launched** — new `website/v2/` folder with 16 pages:
+  - `v2/00 Home.html` — new landing page
+  - `v2/ds/` — design system (Foundations, Asset Library, Category, Asset Detail, Construction, Tokens)
+  - `v2/mk/` — marketing (Service Catalog, Case Studies, Whitepapers, Landing Pages, Diagrams, Social, Skills)
+- **Root redirect switched** — `index.html` now points to `v2/00 Home.html` (was `dark/00 Home.html`)
+- **Home page hero redesign committed** — 5 new banner PNGs (Lighthouse, Characters, Swatches, Typo, Capability Statement) replacing the old CSS collage
+- **Landing Page skill updated** — SKILL.md, levels L0–L3, new LEVELS.md, header.css + header.html reference files
+- **AGENTS.md updated** — index.html redirect target documented
+
+### Commits
+- `2002583` AGENTS: index.html redirect target now points at v2
+- `e79368e` Wiki: README carries the status, links and current structure
+- `6781f28` Switch landing page to v2: index.html redirects to v2/00 Home.html
+- `5ed00e2` Home page hero redesign: new banner PNG cutouts, dark + light updated
+- `747c14a` Update Landing Page skill: SKILL.md, README, .skill, new LEVELS.md
+
+### Wiki
+- **Home page updated** — v2 URLs, site versions table, updated repository structure
+- Quick links now list v2 as current; v1 dark/light marked as archived
+
+---
+
 ## Friday, 14 August 2026 — ✅ Sent to Google Chat
 
 > Sutra update sent at ~10 PM IST. 7 commits, 3 contributors.
@@ -58,7 +86,7 @@ Live and serving on GitHub Pages. 11 dark pages, 11 light pages, 315 assets, 650
 - Wiki URL: https://github.com/intelligaia/Intelligaia-Brand-Assets/wiki
 
 ### Tasks for tomorrow
-- [ ] Commit and push the home page hero redesign + new banner assets
+- [x] Commit and push the home page hero redesign + new banner assets
 - [ ] _Add more tasks here_
 
 ---
