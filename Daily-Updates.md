@@ -4,20 +4,53 @@ Day-by-day log of what changed, what was committed, and what's planned for the I
 
 ---
 
-## Monday, 17 August 2026
+## 17 August 2026
 
-### Status: Website & Library
-**v2 is live.** The brand portal now serves a new site version (`website/v2/`) with `ds/` (design system) and `mk/` (marketing) subsections. Root `index.html` redirects to `v2/00 Home.html`. v1 dark + light themes archived but still accessible.
+### What was covered today
 
-### What's done (design level)
-- **v2 site version launched** — new `website/v2/` folder with 16 pages:
-  - `v2/00 Home.html` — new landing page
-  - `v2/ds/` — design system (Foundations, Asset Library, Category, Asset Detail, Construction, Tokens)
-  - `v2/mk/` — marketing (Service Catalog, Case Studies, Whitepapers, Landing Pages, Diagrams, Social, Skills)
-- **Root redirect switched** — `index.html` now points to `v2/00 Home.html` (was `dark/00 Home.html`)
-- **Home page hero redesign committed** — 5 new banner PNGs (Lighthouse, Characters, Swatches, Typo, Capability Statement) replacing the old CSS collage
-- **Landing Page skill updated** — SKILL.md, levels L0–L3, new LEVELS.md, header.css + header.html reference files
-- **AGENTS.md updated** — index.html redirect target documented
+The new structure of the website is implemented. The site is no longer one flat list of pages behind a single navigation. It is now a landing page and two separate routes, each with its own left navigation and its own set of pages.
+
+**Landing page**
+
+- Opens on a hero, then a clear choice of the two routes as full-width cards
+- Each card carries real illustrations, what is inside, and a direct way in
+- Not a splash screen — it is a full page you can scroll
+
+**Design system route**
+
+- Overview — what is inside and what to do before you start
+- Foundations — philosophy, three principles, four colours, two type families, tokens
+- Asset library — all illustrations by category, at full size, with dimensions and download
+- Category and asset detail pages beneath it
+- Construction method — the grid, the four primitives, the three stages
+- Tokens & handoff — the files to import and the asset URL pattern
+
+**Collateral route**
+
+- Overview — what is inside and how to use it
+- Service catalog, Case studies, Whitepapers
+- Landing pages, Diagrams, Social
+- Skills — where the proposal builder and presentation builder will sit
+
+**Left navigation**
+
+- Replaces the top navigation once you are inside a route
+- Shows only that route, so you are never reading the other half of the site
+- Grouped with labels — Reference and Handoff on one side, Documents, Digital and Automate on the other
+- Only the section you are in expands; everything else stays collapsed, so the list stays short
+- Foundations opens to its five sub-sections; Asset library opens to its seven categories
+- The selection follows the scroll — as you read down a page the marker moves with you, so you always know where you are
+- Clicking a sub-section jumps to it, and the address bar updates so the exact spot can be shared
+- Collapses behind a menu button on smaller screens
+
+**How the pages are structured**
+
+- The header is identical everywhere — entering a route only moves the highlight
+- Every page opens with a title and one line of context, then goes straight into content
+- Overview pages lead with an illustration and use cards with real thumbnails rather than plain text
+- Reference pages are broken into labelled sections, and each section automatically appears in the left navigation
+- Asset pages lead with the finished asset at full size, with details and download beside it
+- Document pages lead with the artifact itself, then a short explanation of the format
 
 ### Commits
 - `2002583` AGENTS: index.html redirect target now points at v2
@@ -26,13 +59,9 @@ Day-by-day log of what changed, what was committed, and what's planned for the I
 - `5ed00e2` Home page hero redesign: new banner PNG cutouts, dark + light updated
 - `747c14a` Update Landing Page skill: SKILL.md, README, .skill, new LEVELS.md
 
-### Wiki
-- **Home page updated** — v2 URLs, site versions table, updated repository structure
-- Quick links now list v2 as current; v1 dark/light marked as archived
-
 ---
 
-## Friday, 14 August 2026 — ✅ Sent to Google Chat
+## 14 August 2026 — ✅ Sent to Google Chat
 
 > Sutra update sent at ~10 PM IST. 7 commits, 3 contributors.
 
@@ -64,7 +93,7 @@ Live and serving on GitHub Pages. 11 dark pages, 11 light pages, 320 assets, 777
 
 ---
 
-## Thursday, 13 August 2026 — ✅ Sent to Google Chat
+## 13 August 2026 — ✅ Sent to Google Chat
 
 > Sutra update sent at ~10 PM IST. No new commits today; hero redesign in progress.
 
@@ -91,7 +120,7 @@ Live and serving on GitHub Pages. 11 dark pages, 11 light pages, 315 assets, 650
 
 ---
 
-## Wednesday, 12 August 2026
+## 12 August 2026
 
 ### Commits (18:00 onwards — 19 commits, 3 contributors)
 

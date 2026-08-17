@@ -131,4 +131,5 @@ The root `index.html` redirects to `v2/00 Home.html`. v1 pages remain live at th
 
 ## Pages
 
-- [[Daily Updates]] — day-by-day log of what changed, committed, and planned
+- [Daily Updates](https://github.com/intelligaia/Intelligaia-Brand-Assets/wiki/Daily-Updates) — day-by-day log of what changed, committed, and planned
+- [Design Log](https://github.com/intelligaia/Intelligaia-Brand-Assets/wiki/Design-Log) — standing reference: the brief, the goal, the structure, the jobs-to-be-done framework, standing rules, defects register
