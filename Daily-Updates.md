@@ -2,6 +2,8 @@
 
 Day-by-day log of what changed, what was committed, and what's planned for the Intelligaia Brand Assets project. Updated automatically by **Sutra** (सूत्र), build-reporting agent.
 
+**Links:** [Live site](https://intelligaia.github.io/Intelligaia-Brand-Assets/) · [v2 landing](https://intelligaia.github.io/Intelligaia-Brand-Assets/v2/00%20Home.html) · [Design system](https://intelligaia.github.io/Intelligaia-Brand-Assets/v2/ds/00%20Start.html) · [Collateral](https://intelligaia.github.io/Intelligaia-Brand-Assets/v2/mk/00%20Start.html) · [Repo](https://github.com/intelligaia/Intelligaia-Brand-Assets) · [Design Log](https://github.com/intelligaia/Intelligaia-Brand-Assets/wiki/Design-Log)
+
 ---
 
 ## 17 August 2026
