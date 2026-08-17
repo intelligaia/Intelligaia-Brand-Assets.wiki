@@ -8,9 +8,13 @@ The single source of truth for how Intelligaia work looks and reads. This wiki t
 
 | What | Link |
 |---|---|
-| **Live site** | https://intelligaia.github.io/Intelligaia-Brand-Assets/ |
+| **Live site (v2 — current)** | https://intelligaia.github.io/Intelligaia-Brand-Assets/ |
+| **v2 landing page** | https://intelligaia.github.io/Intelligaia-Brand-Assets/v2/00%20Home.html |
+| **v2 design system** | https://intelligaia.github.io/Intelligaia-Brand-Assets/v2/ds/00%20Start.html |
+| **v2 marketing** | https://intelligaia.github.io/Intelligaia-Brand-Assets/v2/mk/00%20Start.html |
+| **v1 dark theme (archived)** | https://intelligaia.github.io/Intelligaia-Brand-Assets/dark/00%20Home.html |
+| **v1 light theme (archived)** | https://intelligaia.github.io/Intelligaia-Brand-Assets/light/00%20Home.html |
 | **Repo** | https://github.com/intelligaia/Intelligaia-Brand-Assets |
-| **Dark theme landing** | https://intelligaia.github.io/Intelligaia-Brand-Assets/dark/00%20Home.html |
 | **AGENTS.md** (agent entry point) | https://github.com/intelligaia/Intelligaia-Brand-Assets/blob/main/AGENTS.md |
 | **Figma source** | _Pending — link to be added_ |
 
@@ -20,7 +24,7 @@ The single source of truth for how Intelligaia work looks and reads. This wiki t
 
 A brand portal + asset library for Intelligaia. Two audiences, one source:
 
-- **Humans** browse the HTML portal (`website/light/` and `website/dark/`)
+- **Humans** browse the HTML portal (`website/v2/` — current version, `website/dark/` + `website/light/` — v1 archived)
 - **Agents** parse `website/index.json`, `website/assets/manifest.json`, and the `page-spec` JSON block embedded in every playbook page
 
 The repo is organised as **modules** — self-contained brand deliverables that share this root.
@@ -37,17 +41,23 @@ Intelligaia Brand Assets/
 ├── docs/                          setup notes
 │
 ├── website/                       ── the brand portal (GitHub Pages)
-│   ├── index.html                 redirect → dark/00 Home.html
-│   ├── START HERE.html            theme-switcher portal
+│   ├── index.html                 redirect → v2/00 Home.html (current version)
+│   ├── START HERE.html            v1 theme-switcher portal (archived)
 │   ├── index.json                 machine-readable repo map
-│   ├── assets/                    279+ shared assets (illustrations, icons, tokens, marketing)
+│   ├── assets/                    shared by all versions — 279+ files
 │   │   ├── manifest.json          every asset indexed
 │   │   ├── tokens/                design tokens (W3C, CSS, SCSS, JSON)
 │   │   ├── illustrations/         characters, devices, nature, objects
 │   │   ├── marketing/             banners, sections, people, lettering
 │   │   └── icons/ waves/ letters/ brand/ diagrams/ service-catalog/
-│   ├── light/                     21 pages (full system)
-│   └── dark/                      12 pages (home, foundations, playbooks, collateral)
+│   │
+│   ├── v2/                        ── CURRENT VERSION (live)
+│   │   ├── 00 Home.html           landing page
+│   │   ├── ds/                     design system (Foundations, Asset Library, Category, Asset Detail, Construction, Tokens)
+│   │   └── mk/                     marketing (Service Catalog, Case Studies, Whitepapers, Landing Pages, Diagrams, Social, Skills)
+│   │
+│   ├── dark/                      ── v1 (archived, still accessible)
+│   └── light/                     ── v1 (archived, still accessible)
 │
 ├── Intelligaia Skills/            ── Claude skills (grouped)
 │   ├── Intelligaia Slide Deck Skill/     on-brand decks (Montserrat, #FFD700)
@@ -59,6 +69,18 @@ Intelligaia Brand Assets/
 ├── Nucleux Base Components/       ── Nucleux UI component skill
 └── Readout Tracker Project Status/ ── project readout & status slide templates
 ```
+
+---
+
+## Site versions
+
+| Version | Status | Path | Landing page |
+|---|---|---|---|
+| **v2** | ✅ Current (live) | `website/v2/` | `v2/00 Home.html` |
+| **v1 dark** | Archived (still accessible) | `website/dark/` | `dark/00 Home.html` |
+| **v1 light** | Archived (still accessible) | `website/light/` | `light/00 Home.html` |
+
+The root `index.html` redirects to `v2/00 Home.html`. v1 pages remain live at their direct URLs but are no longer the default landing.
 
 ---
 
@@ -85,11 +107,11 @@ Intelligaia Brand Assets/
 ## Planning & management
 
 ### Current state
-- Portal is live on GitHub Pages (GitHub Actions workflow build)
-- Dark theme: 12 pages (home, foundations, playbooks, collateral, social)
-- Light theme: 21 pages (full system including illustration library, asset detail)
+- **v2 is live** — new site version with `ds/` (design system) and `mk/` (marketing) sub-sections
+- v1 dark + light themes archived but still accessible
 - 5 Claude skills under `Intelligaia Skills/`
 - 2 additional modules: Nucleux Base Components, Readout Tracker
+- GitHub Actions auto-deploys on push to `main`
 
 ### How we manage this repo
 1. **All changes go through `main`** — no long-lived feature branches
