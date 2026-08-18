@@ -6,6 +6,42 @@ Day-by-day log of what changed, what was committed, and what's planned for the I
 
 ---
 
+## 18 August 2026
+
+> Compiled by Sutra (सूत्र). Not yet sent to Google Chat — pending user review.
+
+### What was covered today
+
+The brand portal was moved into its own folder (`website/brand-portal/`) and the previous `website/v2/`, `website/dark/`, and `website/light/` trees were retired into `website/_archive-v1/`. The live `index.html` redirect now points at the new portal. Dark theme only; light follows.
+
+**Structural move (uncommitted locally, staged for next push):**
+- New home at `website/brand-portal/` — landing page + two routes (Design system `ds/`, Collateral `mk/`), 16 pages, all built from scratch from the v2 cut
+- `website/v2/`, `website/dark/`, `website/light/` deleted from the working tree; archived copies kept under `website/_archive-v1/`
+- `website/index.html` redirect retargeted to `brand-portal/00 Home.html`
+- AGENTS.md and README.md updated to describe the new folder layout and the `brand-portal/` entry point
+- 20 new preview thumbnails added under `website/assets/previews/` (case-study, landing-page, social, and whitepaper cards) — real illustrations on the overview cards rather than plain text
+
+**Committed today (in main):**
+- `docs/STATUS.md` rewritten as a plain daily update — six pointers, no page counts or build claims
+- Today's status section rewritten to describe the new structure (landing page, both routes, full left-navigation behaviour, page-type layout rules) instead of listing the minor fixes it was built from
+
+### What's pending
+- Light theme — dark only at the moment
+- Skills page lists the proposal builder and presentation builder; buttons point to the repo folder, builders not built yet
+- Figma and Git links on asset pages are placeholders
+- Landing page content not yet added
+- Left-navigation behaviour on viewer pages (Service catalog, Case studies, Diagrams, Social) still undecided — no in-page sections to follow
+- No retirement date agreed for the archived v1 pages
+- Wide-display check on card thumbnails
+
+### How it's managed
+- All changes go through main — no long-lived feature branches
+- GitHub Actions deploys `website/` to Pages on every push
+- Wiki tracks daily progress, appended automatically by Sutra
+- Figma is the design source of truth; repo is the published mirror
+
+---
+
 ## 17 August 2026
 
 ### What was covered today
