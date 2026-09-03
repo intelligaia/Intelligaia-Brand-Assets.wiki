@@ -22,6 +22,10 @@ _(links from 20 Aug 2026 team broadcast)_
 - https://bestdesignsonx.com
 - https://godly.design
 
+## Design Systems & Agents
+
+- [How to make your design system agent-ready — Medium (Design Bootcamp)](https://medium.com/design-bootcamp/how-to-make-your-design-system-agent-ready-ea4cfc062270) — Google Doc, Grammar, Design System, and Illustration System as one unit, used by different people through agents (added by Rajiv, 2 Sep 2026)
+
 ## Animation
 
 - [12 principles of animation — Raphael Salaja](https://www.raphaelsalaja.com/library/12-principles-of-animation)
