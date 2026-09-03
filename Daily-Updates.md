@@ -6,6 +6,31 @@ Day-by-day log of what changed, what was committed, and what's planned for the I
 
 ---
 
+## 03 September 2026
+
+> Compiled by Sutra (सूत्र). Not yet sent to Google Chat — pending user review.
+
+### What was covered today
+
+No design-level changes today — the repo saw no commits and no uncommitted working-tree changes. No new assets, no page edits, no structural moves. Last activity remains the v2 → brand-portal restructure on 18 August. The site remains live and serving (HTTP 200).
+
+### What's pending
+- Light theme — dark only at the moment
+- Skills page lists the proposal builder and presentation builder; buttons point to the repo folder, builders not built yet
+- Figma and Git links on asset pages are placeholders
+- Landing page content not yet added
+- Left-navigation behaviour on viewer pages (Service catalog, Case studies, Diagrams, Social) still undecided — no in-page sections to follow
+- No retirement date agreed for the archived v1 pages
+- Wide-display check on card thumbnails
+
+### How it's managed
+- All changes go through main — no long-lived feature branches
+- GitHub Actions deploys `website/` to Pages on every push
+- Wiki tracks daily progress, appended automatically by Sutra
+- Figma is the design source of truth; repo is the published mirror
+
+---
+
 ## 27 August 2026
 
 > Compiled by Sutra (सूत्र). Not yet sent to Google Chat — pending user review.
