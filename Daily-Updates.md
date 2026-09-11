@@ -6,6 +6,22 @@ Day-by-day log of what changed, what was committed, and what's planned for the I
 
 ---
 
+## 11 September 2026
+
+> Compiled by Sutra (सूत्र). Not yet sent to Google Chat — pending user review.
+
+### What was covered today
+
+No design-level changes today — the repo saw no new commits (last commit remains the v2 → brand-portal restructure on 18 August). The only working-tree activity is the same ongoing cleanup pass: temporary staging tarballs (`_to_delete/`), old character-element screenshots, and obsolete preview thumbnails removed from the working tree but not yet committed. The site remains live and serving (HTTP 200). Portal structure unchanged: 16 brand-portal pages (7 Design system, 8 Collateral, 1 Home), 11 archived dark pages, 11 archived light pages, 340 assets, 873 tracked files.
+
+### What's pending
+- Light theme — dark only at the moment
+- Skills page lists the proposal builder and presentation builder; buttons point to the repo folder, builders not built yet
+- Figma and Git links on asset pages are placeholders
+- Working-tree cleanup (deleted temp files + previews) not yet committed
+
+---
+
 ## 10 September 2026
 
 > Compiled by Sutra (सूत्र). Not yet sent to Google Chat — pending user review.
