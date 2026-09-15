@@ -6,6 +6,31 @@ Day-by-day log of what changed, what was committed, and what's planned for the I
 
 ---
 
+## 15 September 2026
+
+> Compiled by Sutra (सूत्र). Not yet sent to Google Chat — pending user review.
+
+### What was covered today
+
+**Asset library reorganized into case-study folders.** 18 case-study folders now hold graphics per project (AuctionWire, CCW, Cisco, Colibri, DocuSign, HAX, HPE, Harvard, Hitachi, Motific, PaloAlto, Panoptica, Skuad Mobile, Skuad Web, Synnex, Zuora, agentvine) — replacing the previous flat layout. Video files (*.mov, *.mp4) moved to Git LFS tracking.
+
+**New isometric Numbers set** — 10 SVGs (0–9 + full set) added under `website/assets/Numbers/`.
+
+**Two new pattern SVGs** added to `website/assets/Patterns/` — an arc halftone (cyan-to-teal) and an arc wavy-lines (purple/coral).
+
+**Major asset turnover.** 508 new client assets added; 163 legacy files removed (old banner PNGs, obsolete brand SVGs, legacy case-study HTML). Net: library now indexes 187 assets (down from ~340 — the cull removed non-final/legacy material). Manifest.json and asset AGENTS.md/README updated to match.
+
+**Repo restructuring in progress (uncommitted).** Tokens moved out of `assets/tokens/` into a sibling `website/tokens/`. Non-asset material split into new sibling folders: `_documents/` (case studies, whitepapers, landing pages), `_older-graphics/` (superseded banners, character concepts, lettering), `_meta/` (catalog/grouping JSON), `_templates/`, `_waves/`, `_website-banner-assets/`. A new `website/STRUCTURE.md` documents the reorganization: `assets/` is now illustration library only. All 16 portal pages and `index.json` updated to point at the new paths. Not yet committed.
+
+### What's pending
+- Repo restructure (tokens relocation, non-asset split, STRUCTURE.md) is uncommitted — needs a commit pass
+- Working-tree cleanup (`_to_delete/` tarballs, old wordmark PNG) still uncommitted
+- Light theme — dark only at the moment
+- Skills page builders (proposal/presentation) not built yet — buttons point to repo folders
+- Figma and Git links on asset detail pages are placeholders
+
+---
+
 ## 14 September 2026
 
 > Compiled by Sutra (सूत्र). Not yet sent to Google Chat — pending user review.
