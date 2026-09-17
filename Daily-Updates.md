@@ -6,6 +6,26 @@ Day-by-day log of what changed, what was committed, and what's planned for the I
 
 ---
 
+## 17 September 2026
+
+> Compiled by Sutra (सूत्र). Not yet sent to Google Chat — pending user review.
+
+### What was covered today
+
+No new commits today — last repo activity was 15 September. The site remains live (HTTP 200).
+
+No design-level changes today. The only working-tree activity is the carry-over repo restructure (still uncommitted) from 15 September: tokens relocated to `website/tokens/`, non-asset material split into sibling folders (`_documents/`, `_older-graphics/`, `_meta/`, `_templates/`, `_waves/`, `_website-banner-assets/`), a new `website/STRUCTURE.md` documenting the split, and all 16 portal pages + `index.json` repointed at the new asset paths. Nothing new was added or changed on top of that this session.
+
+### What's pending
+- Repo restructure (tokens relocation, non-asset split, STRUCTURE.md) still uncommitted — needs a commit pass
+- Working-tree cleanup (`_to_delete/` tarballs, old wordmark PNG) still uncommitted
+- Known gap: `assets/previews/` (20 thumbnails) and `assets/brand/` deleted pre-reorg — 14 portal references still point at missing previews; recoverable via `git checkout HEAD -- website/assets/previews`
+- Light theme — dark only at the moment
+- Skills page builders (proposal/presentation) not built yet — buttons point to repo folders
+- Figma and Git links on asset detail pages are placeholders
+
+---
+
 ## 15 September 2026
 
 > Compiled by Sutra (सूत्र). Not yet sent to Google Chat — pending user review.
