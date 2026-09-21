@@ -6,6 +6,23 @@ Day-by-day log of what changed, what was committed, and what's planned for the I
 
 ---
 
+## 21 September 2026
+
+> Compiled by Sutra (सूत्र). Not yet sent to Google Chat — pending user review.
+
+### What was covered today
+
+No new commits today — last repo activity remains 15 September. The site is live (HTTP 200).
+
+The carry-over repo restructure is still uncommitted in the working tree but is now further along: the `website/assets/` folder has been slimmed to an assets-only library (687 tracked asset files), and non-asset material has been split out into dedicated sibling folders — tokens relocated to `website/tokens/`, wave patterns to `website/_waves/` (8 ribbon families), website banner graphics to `website/_website-banner-assets/`, superseded artwork to `website/_older-graphics/`, HTML write-ups to `website/_documents/`, templates to `website/_templates/`, and derived catalogues to `website/_meta/`. A new `website/STRUCTURE.md` documents the split with rules ("assets/ takes assets only", "nothing was deleted").
+
+All 16 brand-portal pages and `index.json` have been repointed at the new paths — banner art, the Intelligaia logo (now `assets/logo/`), card thumbnails, and the token download links on the Tokens & handoff page all reference the relocated folders. No visible design changes beyond path corrections; the portal's look and structure are unchanged.
+
+### What's pending
+- Repo restructure still uncommitted — needs a commit pass to main
+- Skills under `Intelligaia Skills/` remain frozen pending migration verification to the Intelligaia-Skills repo
+- Web/deck typography unification (one signature yellow, one display family) still planned, not started
+
 ## 17 September 2026
 
 > Compiled by Sutra (सूत्र). Not yet sent to Google Chat — pending user review.
