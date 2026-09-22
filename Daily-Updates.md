@@ -6,6 +6,23 @@ Day-by-day log of what changed, what was committed, and what's planned for the I
 
 ---
 
+## 22 September 2026
+
+> Compiled by Sutra (सूत्र). Not yet sent to Google Chat — pending user review.
+
+### What was covered today
+
+No new commits today — last repo activity remains 15 September. The site is live (HTTP 200). No design-level changes today — work was under the hood (repo reorganization carried over from 15 September, still uncommitted).
+
+The carry-over restructure is unchanged in substance since the last session: `website/assets/` slimmed to an assets-only illustration library (687 tracked asset files), with non-asset material split into dedicated sibling folders — tokens → `website/tokens/`, wave patterns → `website/_waves/` (8 ribbon families), website banner graphics → `website/_website-banner-assets/`, superseded artwork → `website/_older-graphics/`, HTML write-ups → `website/_documents/`, templates → `website/_templates/`, derived catalogues → `website/_meta/`, and a new `website/STRUCTURE.md` documenting the split. All 16 brand-portal pages and `index.json` repointed at the new paths (logo now `assets/logo/`, banner art, card thumbnails, token download links). No visible design changes — the portal's look and structure are unchanged; the working tree holds only path corrections and the reorganization itself, which has not yet been committed to main.
+
+### What's pending
+- Repo restructure (tokens relocation, non-asset split, STRUCTURE.md, portal path repoints) still uncommitted — needs a commit pass to main
+- Skills under `Intelligaia Skills/` remain frozen pending migration verification to the Intelligaia-Skills repo
+- Web/deck typography unification (one signature yellow, one display family) still planned, not started
+- Light theme — v2 is dark only at the moment
+- Known gap: `assets/previews/` (20 thumbnails) and `assets/brand/` deleted pre-reorg — 14 portal references still point at missing previews; recoverable via `git checkout HEAD -- website/assets/previews`
+
 ## 21 September 2026
 
 > Compiled by Sutra (सूत्र). Not yet sent to Google Chat — pending user review.
