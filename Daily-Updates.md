@@ -6,6 +6,38 @@ Day-by-day log of what changed, what was committed, and what's planned for the I
 
 ---
 
+## 30 September 2026
+
+> Compiled by Sutra (सूत्र). Not yet sent to Google Chat — pending user review.
+
+### What was covered today
+
+No new commits today — last repo activity remains 15 September. The site is live (HTTP 200). No new design-level work shipped today — the uncommitted reorganization (described below) is unchanged since 22 September, and the live portal still reflects the 15 September commit.
+
+Repo reorganization still uncommitted in the working tree (carried over since 15 September):
+- `website/assets/` slimmed to an assets-only illustration library — 687 tracked asset files (illustrations, icons, letters, diagrams, logo, Numbers, Patterns)
+- Non-asset material split into dedicated sibling folders:
+  - `website/tokens/` — design tokens moved out of `assets/tokens/`
+  - `website/_waves/` — 8 wave/ribbon pattern families
+  - `website/_website-banner-assets/` — Swatches, Typo, Characters, Lighthouse, Capability Statement banner set
+  - `website/_older-graphics/` — superseded banners, sections, lettering-raster, people artwork
+  - `website/_documents/` — case study, whitepaper, landing-page HTML write-ups
+  - `website/_templates/` — service-catalog templates
+  - `website/_meta/` — derived catalogues (catalog, characters, grouped, palette_extracted)
+- `website/STRUCTURE.md` documents the split
+- All 16 brand-portal pages and `index.json` repointed at new paths — logo → `assets/logo/`, banner art, card thumbnails, token download links, Figma reference URLs
+- Temporary incoming tarballs in `_to_delete/` cleaned up (deleted from working tree)
+- The portal's look and structure are unchanged — the working tree holds path corrections and the reorganization itself
+
+Open gap (unchanged): 20 preview thumbnails in `assets/previews/` and the old `assets/brand/` folder were deleted pre-reorganization and are missing from the working tree. The live site still serves them (HTTP 200) because the deployed copy predates the deletion. 4 collateral pages still reference `assets/previews/` paths; these previews are recoverable via `git checkout HEAD -- website/assets/previews`. The new `assets/logo/` path returns 404 on the live site (not yet deployed) — the old `assets/brand/` logo still works live.
+
+### What's pending
+- Repo restructure (tokens relocation, non-asset split, STRUCTURE.md, portal path repoints) still uncommitted — needs a commit pass to main
+- Recover deleted `assets/previews/` (20 thumbnails) and `assets/brand/` before committing, or the portal's collateral pages will show broken images
+- Skills under `Intelligaia Skills/` remain frozen pending migration verification to the Intelligaia-Skills repo
+- Web/deck typography unification (one signature yellow, one display family) still planned, not started
+- Light theme — v2 is dark only at the moment
+
 ## 22 September 2026
 
 > Compiled by Sutra (सूत्र). Not yet sent to Google Chat — pending user review.
