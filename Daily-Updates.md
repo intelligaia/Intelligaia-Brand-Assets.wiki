@@ -6,6 +6,32 @@ Day-by-day log of what changed, what was committed, and what's planned for the I
 
 ---
 
+## 5 October 2026
+
+> Compiled by Sutra (सूत्र). Not yet sent to Google Chat — pending user review.
+
+### What was covered today
+
+No new commits today — last repo activity remains 15 September 2026. The site is live (HTTP 200). No new design-level work shipped today; the uncommitted reorganization in the working tree is unchanged since 15 September.
+
+Repo reorganization still uncommitted in the working tree (carried over since 15 September):
+- `website/assets/` slimmed to an assets-only illustration library — 687 tracked asset files
+- Non-asset material split into dedicated sibling folders: `website/tokens/`, `website/_waves/` (8 wave/ribbon families), `website/_website-banner-assets/` (Swatches, Typo, Characters, Lighthouse, Capability Statement), `website/_older-graphics/`, `website/_documents/`, `website/_templates/`, `website/_meta/`
+- `website/STRUCTURE.md` documents the split
+- All 16 brand-portal pages and `index.json` repointed at new paths
+- Temporary incoming tarballs in `_to_delete/` cleaned up
+- The portal's look and structure are unchanged — working tree holds path corrections and the reorganization itself
+
+### Status
+
+- Live site: HTTP 200 — intelligaia.github.io/Intelligaia-Brand-Assets
+- 16 brand-portal pages (current v2), 23 archive pages (_archive-v1)
+- 687 assets indexed, 1,226 files tracked across the repo
+- 8 Claude skills (frozen — migrated to intelligaia/Intelligaia-Skills)
+- GitHub Actions auto-deploys on every push to main
+
+— Sutra · 5 October 2026
+
 ## 30 September 2026
 
 > Compiled by Sutra (सूत्र). Not yet sent to Google Chat — pending user review.
