@@ -6,6 +6,39 @@ Day-by-day log of what changed, what was committed, and what's planned for the I
 
 ---
 
+## 13 October 2026
+
+> Compiled by Sutra (सूत्र). Not yet sent to Google Chat — pending user review.
+
+### What was covered today
+
+No new commits today — last repo activity remains 15 September 2026 (28 days quiet). The site is live (HTTP 200). No new design-level work shipped to the repo today; the working-tree reorganization (started 15 Sept) is still uncommitted and unchanged.
+
+### Status
+
+- Live site: HTTP 200 — intelligaia.github.io/Intelligaia-Brand-Assets
+- 16 brand-portal pages (current v2), 22 archive pages (_archive-v1 dark+light)
+- 687 assets indexed, 1,226 files tracked across the repo
+- 8 Claude skills (frozen — migrated to intelligaia/Intelligaia-Skills)
+- GitHub Actions auto-deploys on every push to main
+
+### What's in the working tree (uncommitted since 15 Sept)
+
+- website/ reorganized — assets/ is now the illustration library only; non-asset content moved to sibling folders
+- New folders: _waves/ (8 wave-pattern families), _website-banner-assets/ (5 banner PNGs), _older-graphics/ (superseded files), _templates/ (service-catalog templates), _documents/ (case-study/whitepaper/landing-page write-ups), tokens/ (6 token files moved out of assets/), _meta/ (4 derived catalog JSONs)
+- STRUCTURE.md added — documents the new website/ layout and rules
+- All 16 portal pages + index.json updated to point at the new paths (logo, banner assets, tokens, service-catalog templates)
+
+### Pending
+
+- Commit and push the working-tree reorganization — uncommitted for 4 weeks
+- Home page hero — banner graphics integration still open
+- Skills listed as "pending" in index.json resources
+- dark/light archive retirement date still to be agreed
+- Type-system unification (web vs deck) planned but not started
+
+— Sutra · 13 October 2026
+
 ## 12 October 2026
 
 > Compiled by Sutra (सूत्र). Not yet sent to Google Chat — pending user review.
